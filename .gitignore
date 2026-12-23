@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.DS_Store
+双击直接预览.html
+启动展示.command

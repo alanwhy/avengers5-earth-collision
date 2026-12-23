@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>复仇者联盟5：毁灭之日 — 多元宇宙对撞 (Incursion)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="canvas-stage" aria-label="多元宇宙双地球碰撞三维场景"></div>
+
+  <!-- Opening Theatrical Title Veil (Live 3D WebGL already running behind it) -->
+  <section id="intro-veil" class="intro-veil" role="dialog" aria-labelledby="intro-title">
+    <div class="intro-inner">
+      <p class="intro-universe">地球-616 与 地球-10005 边界崩塌</p>
+      <h1 id="intro-title" class="intro-title">复仇者联盟5：毁灭之日</h1>
+      <p class="intro-subtitle">当两座平行宇宙的地球在彼此的苍穹中迎面坠落，洛希极限将在八小时倒计时归零前撕碎大陆与海洋。</p>
+      <div class="intro-actions">
+        <button id="btn-enter-sound" class="btn-primary" type="button">进入对撞现场（开启震撼声场）</button>
+        <button id="btn-enter-mute" class="btn-quiet" type="button">静音进入</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Cinema Letterbox Bar -->
+  <header id="hud-top" class="letterbox-top">
+    <div class="brand-block">
+      <a id="back-home-link" class="back-home-link" href="../" title="返回个人作品集">← 作品集</a>
+      <span class="film-title">复仇者联盟5：毁灭之日</span>
+      <span class="shot-indicator" id="shot-label">导演自动运镜（近地仰望 · 末日苍穹）</span>
+    </div>
+
+    <div class="telemetry-strip" aria-live="off">
+      <div class="metric">
+        <span class="metric-label">地表间距</span>
+        <span class="metric-value" id="val-distance">10,830 km</span>
+      </div>
+      <div class="metric">
+        <span class="metric-label">潮汐引力</span>
+        <span class="metric-value" id="val-gravity">1.1 G</span>
+      </div>
+      <div class="metric metric-countdown">
+        <span class="metric-label">湮灭倒计时</span>
+        <span class="metric-value" id="val-countdown">00:08:00.00</span>
+      </div>
+    </div>
+
+    <div class="utility-actions">
+      <button id="btn-audio" class="hud-btn" type="button" aria-pressed="false">开启声场</button>
+      <button id="btn-hide-ui" class="hud-btn" type="button" title="按 H 键切换纯享画面">纯享画面</button>
+    </div>
+  </header>
+
+  <!-- Concise Narrative Stage Caption -->
+  <aside id="stage-caption" class="stage-caption">
+    <h2 id="stage-heading" class="stage-heading">边界侵蚀</h2>
+    <p id="stage-desc" class="stage-desc">平行宇宙地球-10005刺破猩红维度裂隙，倒悬于主宇宙天穹之上。</p>
+  </aside>
+
+  <!-- Bottom Director Control Bar -->
+  <footer id="hud-bottom" class="letterbox-bottom">
+    <nav class="camera-deck" aria-label="摄影机机位切换">
+      <button class="cam-btn is-active" data-cam="auto" type="button">导演运镜</button>
+      <button class="cam-btn" data-cam="horizon" type="button">近地仰望</button>
+      <button class="cam-btn" data-cam="macro" type="button">双星全景</button>
+      <button class="cam-btn" data-cam="rift" type="button">洛希裂谷</button>
+      <button class="cam-btn" data-cam="orbital" type="button">极轨俯瞰</button>
+      <button class="cam-btn" data-cam="free" type="button">自由环绕</button>
+    </nav>
+
+    <div class="timeline-deck">
+      <button id="btn-play" class="hud-btn btn-play" type="button" aria-label="暂停或继续演化">暂停</button>
+      <div class="scrubber-wrap">
+        <input
+          id="timeline-slider"
+          class="timeline-slider"
+          type="range"
+          min="0"
+          max="1000"
+          value="0"
+          aria-label="地球对撞时间轴进度"
+        />
+      </div>
+    </div>
+
+    <div class="climax-deck">
+      <button id="btn-trigger-impact" class="hud-btn btn-danger" type="button">直达撞击奇点</button>
+      <button id="btn-reset" class="hud-btn" type="button">重演</button>
+    </div>
+  </footer>
+
+  <!-- Subtle restore button when in Pure Cinema Mode -->
+  <button id="btn-restore-ui" class="restore-ui-btn is-hidden" type="button">显示控制栏 (H)</button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

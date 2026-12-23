@@ -1,0 +1,22 @@
+{
+  "name": "avengers5-earth-collision",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "复仇者联盟5：毁灭之日 — 多元宇宙双地球对撞 (Incursion) Three.js IMAX 级视觉展示",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "d3-geo": "^3.1.1",
+    "three": "^0.174.0",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.0.3"
+  }
+}
